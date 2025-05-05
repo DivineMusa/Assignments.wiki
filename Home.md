@@ -148,5 +148,9 @@ D. (10 pts) Generate boundary value test cases.
 		assertEquals(0,output_f);
 	}
 E. (10 pts) Implement the average function in a class Average and generate test cases using Junit. (Please also submit this part of the assignment in your individual GitHub classroom code)
-<img width="959" alt="image" src="https://github.com/user-attachments/assets/978fe954-b308-4708-b853-9f97635c590e" />
+I injected a Failures by putting an error in the for loop. I changed the i=0 to i=1.
+<img width="959" alt="image" src="https://github.com/user-attachments/assets/cdf5d7cc-fee0-449c-bb96-4139694f523c" />
 
+As you can see all the tests failed because if i=0 the first element of the array is never taken into account when calculating the average. This would make each expected value to be false. Lets fix this error.
+<img width="958" alt="image" src="https://github.com/user-attachments/assets/b97ba5e2-c970-4ca2-ad5d-49badae7db14" />
+0 Failures.
