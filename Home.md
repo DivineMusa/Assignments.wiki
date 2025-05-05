@@ -154,3 +154,6 @@ I injected a Failures by putting an error in the for loop. I changed the i=0 to 
 As you can see all the tests failed because if i=0 the first element of the array is never taken into account when calculating the average. This would make each expected value to be false. Lets fix this error.
 <img width="958" alt="image" src="https://github.com/user-attachments/assets/b97ba5e2-c970-4ca2-ad5d-49badae7db14" />
 0 Failures.
+
+G. (25 pts) Measure the code coverage using a code coverage tools such as EclEmma. Your test case must achieve 100% branch coverage.
+<img width="560" alt="image" src="https://github.com/user-attachments/assets/49eb67a0-40ac-4df9-b164-a229ef7c346a" />
